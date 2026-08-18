@@ -1,0 +1,25 @@
+# Git hygiene for bounty work
+
+# Intercept / session dumps
+*.har
+*.burp
+*.zap
+*.jsonl
+cookies.txt
+*.cookie
+
+# Keys and identity documents
+*.pem
+*.key
+*.p12
+*.kdbx
+*nric*
+*passport*
+*kyx*
+*kyc*
+
+# Local secret notes
+.env
+.env.*
+secrets.md
+credentials.md

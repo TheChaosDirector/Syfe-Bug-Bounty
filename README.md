@@ -1,4 +1,21 @@
 # Syfe-Bug-Bounty
+
+Local notes for the **Syfe** program on HackerOne: [hackerone.com/syfe_bbp](https://hackerone.com/syfe_bbp/).
+
+**Live policy and scope on HackerOne always win** if they differ from this repo.
+
+| File | What it is |
+| --- | --- |
+| [RESEARCH_PLAN.md](./RESEARCH_PLAN.md) | Legal, in-policy research plan (no live testing from this repo) |
+| [research-log.md](./research-log.md) | Private work tracker template — do not commit secrets |
+| [scopes_for_syfe_bbp_at_2026-08-18_17_19_11_UTC.csv](./scopes_for_syfe_bbp_at_2026-08-18_17_19_11_UTC.csv) | Scope snapshot dated 18 Aug 2026 |
+
+This repository is for **planning and reporting**. Do not attack Syfe from here. Test only on accounts you own, inside the program rules.
+
+---
+
+# Program policy snapshot
+
 Overview
 Last updated on August 21, 2025. View changes 
 Disclosure Policy
